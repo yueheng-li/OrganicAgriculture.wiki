@@ -1,4 +1,4 @@
-[监控工具介绍](http://www.oschina.net/translate/7-monitoring-tools-to-prevent-the-next-doomsday)
+
 * 代码管理（SCM）：GitHub、GitLab、BitBucket、SubVersion
 
 * 构建工具：Ant、Gradle、maven
@@ -18,9 +18,9 @@
 * 脚本语言：python、ruby、shell
 
 * 日志管理：ELK、Logentries
-
+[日志ELK](http://www.tuicool.com/articles/YR7RRr)
 * 系统监控：Datadog、Graphite、Icinga、Nagios
-
+[监控工具介绍](http://www.oschina.net/translate/7-monitoring-tools-to-prevent-the-next-doomsday)
 * 性能监控：AppDynamics、New Relic、Splunk
 
 * 压力测试：JMeter、Blaze Meter、loader.io
