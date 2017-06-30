@@ -23,4 +23,5 @@ CMD /opt/apache-tomcat-7.0.63/bin/catalina.sh run
 ```
 * docker build -t jenkins/centos:v1 .
 * docker run -d -p 80:8080 jenkins/centos:v1
+[实例参考](http://www.cnblogs.com/Leo_wl/p/4314792.html)
 [jenkinsci/docker](https://github.com/jenkinsci/docker)
