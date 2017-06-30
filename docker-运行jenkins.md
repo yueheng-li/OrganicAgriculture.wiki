@@ -21,5 +21,6 @@ RUN wget -P /opt/apache-tomcat-7.0.63/webapps http://mirrors.jenkins-ci.org/war/
 RUN yum install git -y
 CMD /opt/apache-tomcat-7.0.63/bin/catalina.sh run
 ```
-docker build -t jenkins/centos:v1 .
+* docker build -t jenkins/centos:v1 .
+* docker run -d -p 80:8080 jenkins/centos:v1
 [jenkinsci/docker](https://github.com/jenkinsci/docker)
